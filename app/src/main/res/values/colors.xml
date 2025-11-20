@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Existing colors -->
+    <color name="screen_background">#F6F7FB</color> <!-- very light -->
+    <color name="card_background">#F9EFD9</color> <!-- beige card -->
+    <color name="primary_blue">#1E88FF</color> <!-- vivid blue -->
+    <color name="title_text">#0F1724</color> <!-- near black for headline -->
+    <color name="subtitle_text">#6B7280</color> <!-- muted gray -->
+    <color name="terms_text">#6B7280</color>
+    <color name="btn_secondary_bg">#F1F5F9</color> <!-- light gray button background -->
+    <color name="btn_secondary_text">#0F1724</color>
+    <color name="link_blue">#1E88E5</color>
+    <color name="black">#000000</color>
+
+    <!-- New colors added -->
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#E5E7EB</color> <!-- divider / shadow -->
+    <color name="progress_bg">#E0E0E0</color> <!-- background of progress bar -->
+    <color name="progress_blue">#1E88FF</color> <!-- progress bar foreground -->
+    <color name="highlight_blue">#EEF6FF</color> <!-- light blue background for sections -->
+    <color name="icon_tint">#3B82F6</color> <!-- subtle blue for icons -->
+    <color name="bottom_nav_inactive">#9CA3AF</color> <!-- gray for inactive icons/text -->
+    <color name="bottom_nav_active">#1E88FF</color> <!-- blue for active icon/text -->
+    <color name="bottom_nav_tint">#9AA6B2</color>
+    <color name="teal_700">#00796B</color>
+    <color name="darker_gray">#A9A9A9</color>
+    <color name="orange">#FFA500</color>
+
+    <color name="purple_500">#6B46C1</color>
+    <color name="purple_700">#5A3BB0</color>
+    <color name="bg">#FFF8FF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+</resources>

@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_home" android:icon="@drawable/ic_home" android:title="Home" />
+    <item android:id="@+id/menu_aptitude" android:icon="@drawable/ic_aptitude" android:title="Aptitude" />
+    <item android:id="@+id/menu_interview" android:icon="@drawable/ic_interview" android:title="Interview" />
+    <item android:id="@+id/menu_chatbot" android:icon="@drawable/ic_chatbot" android:title="Chatbot" />
+</menu>

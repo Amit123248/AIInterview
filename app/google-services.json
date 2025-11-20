@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "934362362299",
+    "project_id": "aiinterview-64313",
+    "storage_bucket": "aiinterview-64313.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934362362299:android:2096d874c96a64945f949e",
+        "android_client_info": {
+          "package_name": "com.example.aiinterview"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT3h_FRLFNv6dJPje9xwXuQGixc1hhWIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

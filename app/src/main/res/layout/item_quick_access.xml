@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="260dp"
+    android:layout_height="130dp"
+    android:layout_marginEnd="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:padding="12dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/texts"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@+id/ivThumb"
+            android:layout_marginEnd="12dp">
+
+            <TextView
+                android:id="@+id/tvSmallTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Aptitude Test"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/tvBoldTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Assess Your Skills"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:layout_marginTop="6dp"
+                android:textColor="#FFFFFF"/>
+
+            <TextView
+                android:id="@+id/tvSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gauge your strengths and areas for improvement."
+                android:textSize="12sp"
+                android:layout_marginTop="6dp"
+                android:textColor="#FFFFFF"
+                android:maxLines="3"
+                android:ellipsize="end"/>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/ivThumb"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_card_placeholder"
+            android:contentDescription="thumb"
+            android:scaleType="centerCrop" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

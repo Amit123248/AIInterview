@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InterviewPrep</string>
+    <string name="illustration">Illustration</string>
+    <string name="title_text">Ace Your Interviews</string>
+    <string name="subtitle_text">Comprehensive interview preparation from aptitude to HR, powered by an AI chatbot.</string>
+    <string name="register">Register</string>
+    <string name="login">Log In</string>
+    <string name="terms_text">By continuing, you agree to our Terms of Service and Privacy Policy.</string>
+    <string name="avatar"> avatar </string>
+
+    <string name="app_name1">AI Interview App</string>
+    <string name="dev_photo">Developer photo</string>
+    <string name="email">Email</string>
+    <string name="github">GitHub</string>
+    <string name="share_app">Share</string>
+
+    <string name="verbal_title">Verbal Reasoning — Quiz</string>
+    <string name="submit">Submit</string>
+    <string name="review">Review</string>
+    <string name="title_activity_chatbot">chatbot</string>
+    <string name="title_activity_main">MainActivity</string>
+
+</resources>
